@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#e63946</color>
+    <color name="primary_light">#ffeef0</color>
+    <color name="purple_500">#6750A4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="food_bg">#FFF8E1</color>
+    <color name="clothing_bg">#E3F2FD</color>
+</resources>
